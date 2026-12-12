@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <!-- Mochi, the Lusa Hotels bellhop cat (original drawing) -->
+  <path d="M146 212 C186 206 192 160 170 146 C160 140 152 150 160 158 C172 170 166 196 142 198 Z" fill="#E8964A"/>
+  <path d="M168 150 l6 -3 M172 164 l7 -1 M170 180 l7 2" stroke="#C9773A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 150 Q100 132 142 150 L152 222 Q100 236 48 222 Z" fill="#1F3A5C"/>
+  <path d="M50 214 Q100 228 150 214 L152 222 Q100 236 48 222 Z" fill="#C9A45C"/>
+  <path d="M84 146 L100 186 L116 146 Q100 142 84 146 Z" fill="#FFF8EC"/>
+  <path d="M84 146 L100 186 L92 150 Z M116 146 L100 186 L108 150 Z" fill="#C9A45C" opacity=".9"/>
+  <g fill="#E3C27A" stroke="#A8823F" stroke-width="1"><circle cx="88" cy="196" r="4"/><circle cx="112" cy="196" r="4"/><circle cx="88" cy="210" r="4"/><circle cx="112" cy="210" r="4"/></g>
+  <ellipse cx="62" cy="214" rx="15" ry="11" fill="#F2A65A"/><ellipse cx="138" cy="214" rx="15" ry="11" fill="#F2A65A"/>
+  <path d="M56 218 v-5 M62 219 v-6 M68 218 v-5 M132 218 v-5 M138 219 v-6 M144 218 v-5" stroke="#C9773A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M56 70 L58 22 L94 54 Z" fill="#F2A65A"/><path d="M144 70 L142 22 L106 54 Z" fill="#F2A65A"/>
+  <path d="M63 60 L64 34 L84 54 Z" fill="#F7B7B0"/><path d="M137 60 L136 34 L116 54 Z" fill="#F7B7B0"/>
+  <ellipse cx="100" cy="100" rx="60" ry="50" fill="#F2A65A"/>
+  <path d="M92 56 l2 12 M100 54 v14 M108 56 l-2 12" stroke="#C9773A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M42 96 h10 M41 106 h10 M158 96 h-10 M159 106 h-10" stroke="#C9773A" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="100" cy="120" rx="30" ry="20" fill="#FFF1DC"/>
+  <ellipse cx="66" cy="118" rx="9" ry="5.5" fill="#F48C8C" opacity=".55"/><ellipse cx="134" cy="118" rx="9" ry="5.5" fill="#F48C8C" opacity=".55"/>
+  <ellipse cx="78" cy="98" rx="9" ry="11" fill="#1C2530"/><ellipse cx="122" cy="98" rx="9" ry="11" fill="#1C2530"/>
+  <circle cx="81" cy="94" r="3.4" fill="#fff"/><circle cx="125" cy="94" r="3.4" fill="#fff"/>
+  <circle cx="75.5" cy="103" r="1.6" fill="#fff"/><circle cx="119.5" cy="103" r="1.6" fill="#fff"/>
+  <path d="M94 110 h12 l-6 7 Z" fill="#E7707A" stroke="#E7707A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M100 117 v4 M100 121 q-6 6 -11 1 M100 121 q6 6 11 1" stroke="#7A4A2A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M74 116 L46 110 M74 122 L46 124 M126 116 L154 110 M126 122 L154 124" stroke="#7A4A2A" stroke-width="1.3" stroke-linecap="round" opacity=".55"/>
+  <path d="M80 146 L100 154 L80 162 Z M120 146 L100 154 L120 162 Z" fill="#B4413B"/>
+  <circle cx="100" cy="154" r="4.5" fill="#8E2F2B"/>
+  <g transform="rotate(-12 104 46)">
+    <rect x="76" y="32" width="56" height="26" rx="4" fill="#B4413B"/>
+    <rect x="76" y="48" width="56" height="7" fill="#C9A45C"/>
+    <ellipse cx="104" cy="32" rx="28" ry="6" fill="#CE524B"/>
+    <circle cx="104" cy="29" r="4.5" fill="#E3C27A" stroke="#A8823F" stroke-width="1"/>
+    <ellipse cx="104" cy="58" rx="28" ry="5" fill="#8E2F2B"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1E4D6B"
+backgroundColor = "#F7F5F0"
+secondaryBackgroundColor = "#EDE8DF"
+textColor = "#1C2530"
+borderColor = "#E2DCD0"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap"
+baseRadius = "8px"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"

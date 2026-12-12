@@ -17,7 +17,7 @@ You need Python 3.13 and a free Groq API key (https://console.groq.com) for the 
 python3.13 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env               # then paste your key into .env
+echo "GROQ_API_KEY=your-key-here" > .env
 streamlit run app.py
 ```
 

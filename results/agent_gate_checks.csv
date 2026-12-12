@@ -1,0 +1,7 @@
+desk,case,passed
+revenue,Write blocked,True
+revenue,Other desk's table blocked,True
+sales,Other desk's table blocked,True
+revenue,Two statements blocked,True
+revenue,Single bookings hidden (groups under 5),True
+revenue,Rows without a count blocked,True

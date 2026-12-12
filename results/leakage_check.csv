@@ -1,0 +1,3 @@
+setup,auc,brier
+Without the 7 leaky columns,0.8995,0.1164
+With the 7 leaky columns,1.0,0.0

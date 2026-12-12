@@ -1,0 +1,4 @@
+book_date,bookings_on_book,predicted_cancel_rate,actual_cancel_rate,model_rooms_missed_per_night,flat_rate_rooms_missed_per_night,new_requests,new_requests_predicted_rate,new_requests_actual_rate
+2017-06-01,5447,0.12,0.097,2.11,13.76,1764,0.159,0.23
+2017-07-01,5296,0.11,0.1,2.02,12.89,1732,0.178,0.249
+2017-08-01,2699,0.083,0.076,1.83,13.2,730,0.111,0.159

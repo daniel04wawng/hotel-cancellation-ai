@@ -40,6 +40,9 @@ The trained model is included in `models/`, so no training is needed to run the 
 | `lusa/ui.py` | Styles, cards and charts |
 | `scripts/train.py` | Retrains the shipped model and saves it to `models/cancel_model.joblib` |
 | `scripts/compare_models.py` | Compares all candidate models with a random split and a monthly expanding window |
+| `scripts/leakage_check.py` | Shows what the 7 dropped columns do: AUC 1.00 with them, 0.90 without |
+| `scripts/evaluate_holdout.py` | Scores the shipped model on three unseen booking books against today's flat rate |
+| `scripts/agent_eval.py` | Runs 24 scripted questions through Mochi and 6 query-gate checks (needs a Groq key) |
 | `data/hotel_bookings.csv` | The final dataset (119,390 bookings, July 2015 to August 2017) |
 | `models/cancel_model.joblib` | The trained model the app uses |
 | `results/` | Model comparison results |
@@ -66,6 +69,9 @@ The trained model is included in `models/`, so no training is needed to run the 
 ```bash
 python -m scripts.train                       # about 3 minutes
 python -m scripts.compare_models --trend      # about 45 minutes for all models
+python -m scripts.leakage_check
+python -m scripts.evaluate_holdout
+python -m scripts.agent_eval
 ```
 
 ## Deploying

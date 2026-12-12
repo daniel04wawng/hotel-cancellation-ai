@@ -1,0 +1,3 @@
+training_rows,predicted_cancel_rate,actual_cancel_rate
+Booking-day rows only (earlier version),0.291,0.097
+Booking-day rows + weekly snapshots (shipped),0.12,0.097

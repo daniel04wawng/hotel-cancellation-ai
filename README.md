@@ -43,6 +43,7 @@ The trained model is included in `models/`, so no training is needed to run the 
 | `scripts/leakage_check.py` | Shows what the 7 dropped columns do: AUC 1.00 with them, 0.90 without |
 | `scripts/evaluate_holdout.py` | Scores the shipped model on three unseen booking books against today's flat rate |
 | `scripts/agent_eval.py` | Runs 8 query-gate checks, then 24 scripted questions through Mochi (needs a Groq key; `--gates-only` skips them) |
+| `scripts/app_smoke.py` | Loads both desks headlessly and records any errors |
 | `scripts/value_estimate.py` | Turns the measured forecast gain into the yearly value range, with its assumptions |
 | `data/hotel_bookings.csv` | The final dataset (119,390 bookings, July 2015 to August 2017) |
 | `models/cancel_model.joblib` | The trained model the app uses |
@@ -74,6 +75,7 @@ python -m scripts.leakage_check
 python -m scripts.evaluate_holdout
 python -m scripts.agent_eval
 python -m scripts.value_estimate
+python -m scripts.app_smoke
 ```
 
 ## Deploying
@@ -87,6 +89,6 @@ The app runs on Railway: `railway.json` holds the start command and health check
 | --- | --- |
 | Simulated booking book and request stream | A live feed from the hotel's booking system |
 | Actions change an in-memory copy, with undo | Write-back to the booking system, with audit export |
-| One team passcode | Single sign-on and per-user roles |
+| Open link, optional team passcode | Single sign-on and per-user roles |
 | Manual retraining script | Scheduled monthly retraining with drift alerts |
 | Assumed hotel sizes (226 and 187 rooms) | The hotel's real room inventory |

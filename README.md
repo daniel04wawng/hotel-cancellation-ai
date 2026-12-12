@@ -91,4 +91,4 @@ The app runs on Railway: `railway.json` holds the start command and health check
 | Actions change an in-memory copy, with undo | Write-back to the booking system, with audit export |
 | Open link, optional team passcode | Single sign-on and per-user roles |
 | Manual retraining script | Scheduled monthly retraining with drift alerts |
-| Assumed hotel sizes (226 and 187 rooms) | The hotel's real room inventory |
+| Hotel sizes from the busiest night in the data (226 and 187 rooms) | The hotel's real room inventory |

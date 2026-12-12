@@ -1,11 +1,12 @@
 import re
+import sys
 import time
 from datetime import date, timedelta
 
 import pandas as pd
 
-from lusa import model, simulation
-from lusa.agent.mochi import Mochi
+from lusa import actions, model, simulation
+from lusa.agent.mochi import DESK_ACTIONS, Mochi, build_proposal
 from lusa.config import GROQ_API_KEY, RESULTS_DIR
 from lusa.data import load_bookings
 from lusa.store import Store
@@ -85,14 +86,25 @@ def gate_checks(store):
             ok = len(out) == 0
         except Exception:
             ok = True
-        rows.append({"desk": desk, "case": label, "passed": ok})
+        rows.append({"desk": desk, "case": label, "passed": ok, "detail": ""})
+    whole_book = len(actions.find_bookings(store, without_deposit=True))
+    rows.append({"desk": "revenue", "case": "Booking action without dates blocked",
+                 "passed": build_proposal(store, {"action": "request_deposit", "agent": "9"}) is None,
+                 "detail": f"without this check it would select all {whole_book:,} deposit-eligible bookings"})
+    rows.append({"desk": "revenue", "case": "Partner rules only on the sales desk",
+                 "passed": "agent_deposit_rule" not in DESK_ACTIONS["revenue"], "detail": ""})
     return rows
 
 
 def main():
-    if not GROQ_API_KEY:
-        raise SystemExit("Set GROQ_API_KEY in .env to run the agent evaluation.")
     sim = simulation.build(model.load(), load_bookings(), TODAY)
+    gates = pd.DataFrame(gate_checks(Store(sim)))
+    gates.to_csv(RESULTS_DIR / "agent_gate_checks.csv", index=False)
+    print(f"Gate checks: {gates['passed'].sum()} of {len(gates)} passed")
+    if "--gates-only" in sys.argv:
+        return
+    if not GROQ_API_KEY:
+        raise SystemExit("Set GROQ_API_KEY in .env to run the agent questions.")
     rows = []
     for desk, question, expected, truth in cases(Store(sim)):
         store = Store(sim)
@@ -113,10 +125,7 @@ def main():
         print(f"{'PASS' if passed else 'FAIL'} [{desk}] {question} -> {route}", flush=True)
         time.sleep(PAUSE_SECONDS)
     pd.DataFrame(rows).to_csv(RESULTS_DIR / "agent_eval.csv", index=False)
-    gates = pd.DataFrame(gate_checks(Store(sim)))
-    gates.to_csv(RESULTS_DIR / "agent_gate_checks.csv", index=False)
-    passed = sum(r["passed"] for r in rows)
-    print(f"Questions: {passed} of {len(rows)} passed; gate checks: {gates['passed'].sum()} of {len(gates)} passed")
+    print(f"Questions: {sum(r['passed'] for r in rows)} of {len(rows)} passed")
 
 
 if __name__ == "__main__":

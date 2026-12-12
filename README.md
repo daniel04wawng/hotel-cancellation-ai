@@ -42,7 +42,8 @@ The trained model is included in `models/`, so no training is needed to run the 
 | `scripts/compare_models.py` | Compares all candidate models with a random split and a monthly expanding window |
 | `scripts/leakage_check.py` | Shows what the 7 dropped columns do: AUC 1.00 with them, 0.90 without |
 | `scripts/evaluate_holdout.py` | Scores the shipped model on three unseen booking books against today's flat rate |
-| `scripts/agent_eval.py` | Runs 24 scripted questions through Mochi and 6 query-gate checks (needs a Groq key) |
+| `scripts/agent_eval.py` | Runs 8 query-gate checks, then 24 scripted questions through Mochi (needs a Groq key; `--gates-only` skips them) |
+| `scripts/value_estimate.py` | Turns the measured forecast gain into the yearly value range, with its assumptions |
 | `data/hotel_bookings.csv` | The final dataset (119,390 bookings, July 2015 to August 2017) |
 | `models/cancel_model.joblib` | The trained model the app uses |
 | `results/` | Model comparison results |
@@ -72,6 +73,7 @@ python -m scripts.compare_models --trend      # about 45 minutes for all models
 python -m scripts.leakage_check
 python -m scripts.evaluate_holdout
 python -m scripts.agent_eval
+python -m scripts.value_estimate
 ```
 
 ## Deploying

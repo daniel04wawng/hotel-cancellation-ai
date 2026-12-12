@@ -1,0 +1,2 @@
+fewer_rooms_misjudged_per_night,average_room_rate_cad,low_assumption,high_assumption,value_low_cad_per_year,value_high_cad_per_year
+6.33,157.0,50% of misjudged rooms cost one night,every misjudged room costs a night; 50% are walked guests at 3x,181000.0,726000.0
